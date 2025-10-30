@@ -1,0 +1,138 @@
+.body{
+  height:100vh;
+  display: flex;
+  flex-direction:column;
+  position:relative;
+}
+.wrapper {
+  width: 1200px;
+  margin: 0 auto;
+}
+.header{
+  height:60px;
+  display:flex;
+  justify-content:space-between;
+}
+.header .left{
+  padding-left:24px;
+}
+.header .left ul{
+  display:flex;
+}
+.header .left ul li{
+  color:#222;
+  margin-right:24px;
+  margin-top:19px;
+  font: 13px / 23px Arial, sans-serif;
+}
+.header .left ul li a:hover{
+  color:#4e6ef2;
+}
+.header .right{
+  padding-right:24px;
+}
+.header .right ul{
+  display:flex;
+}
+.header .right ul li{
+  margin-left:32px;
+  margin-top:19px;
+  font: 13px / 23px Arial, sans-serif;
+  color:#222;
+}
+.header .right ul li:nth-child(1) a:hover{
+  color:#4e6ef2;
+}
+.header .right ul li:nth-child(2) a{
+  display: inline-block;
+  background-color: #4e6ef2;
+  height: 24px;
+  width: 48px;
+  line-height: 24px;
+  border-radius:6px;
+  text-align:center;
+  color:#fff;
+}
+.main-content{
+  flex:1;
+  height:auto;
+}
+.logo .wrapper{
+  margin-top:113px;
+  height:130px;
+  background-image: url(../images/logo.png);
+  background-position:center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+ #search{
+  display:flex;
+  justify-content: center;
+  justify-items:center;
+  padding:12px 87px 12px 87px;
+ }
+  #search .text{
+  width:546px;
+  height:44px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border:2px solid #c4c7ce;
+  border-radius:10px 0 0 10px;
+  border-right:none;
+  position:relative;
+  }
+ #search .text input{
+  width:542px;
+  height:32px;
+  outline:none;
+  border:none;
+ }
+ #search .text span{
+  position:absolute;
+  right:10px;
+  cursor:pointer;
+  font-size:22px;
+ }
+ #search .button input{
+  width:108px;
+  height:44px;
+  background-color: #4e6ef2;
+  outline:none;
+  border:none;
+  cursor:pointer;
+  font-size:17px;
+  color:#fff;
+  border-radius:0 10px 10px 0;
+ }
+ .foot{
+  position:absolute;
+  bottom:5px;
+  left:5px;
+  right:5px;
+  display:flex;
+  justify-content:space-between;
+  margin-top:auto;
+}
+ .foot .foot-left ul{
+  display:flex;
+ }
+ .foot .foot-left ul li{
+  font-size:12px;
+
+  margin-right:9px;
+ }
+ .foot .foot-left ul li a{
+  color:#9195A380;
+ }
+ .foot .foot-right ul{
+  display:flex;
+ }
+ .foot .foot-right ul li{
+  font-size:12px;
+  color:#9195A380;
+  margin-right:9px;
+ }
+ .foot .foot-right ul li a{
+  color:#9195A380;
+ }
